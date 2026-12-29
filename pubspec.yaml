@@ -60,9 +60,13 @@ dependencies:
   cached_network_image: ^3.4.1
   mask_text_input_formatter: ^2.9.0
   package_info_plus: ^8.3.0
-  new_version_plus: ^0.1.1
+#  new_version_plus: ^0.1.1
 
 #  flutter_date_range_picker: ^0.2.1
+
+# geolocator_android 4.6.2+ needs Flutter 3.27+; remove after upgrading Flutter.
+dependency_overrides:
+  geolocator_android: 4.6.1
 
 dev_dependencies:
   flutter_test:

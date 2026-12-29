@@ -7,7 +7,7 @@ import "package:hamara_bima_expo_application/features/screens/gate_entry_screen.
 import "package:hamara_bima_expo_application/features/screens/stall_entry_screen.dart";
 import "package:hamara_bima_expo_application/features/widgets/common.dart";
 import "package:hamara_bima_expo_application/utils/extensions/build_context_ext.dart";
-import "package:new_version_plus/new_version_plus.dart";
+// import "package:new_version_plus/new_version_plus.dart";
 import "package:package_info_plus/package_info_plus.dart";
 import "package:shared_preferences/shared_preferences.dart";
 
